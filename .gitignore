@@ -1,0 +1,51 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Test outputs
+Testing/
+CTestTestfile.cmake
+
+# Third-party libraries (if using git submodules or manual installation)
+third_party/json/include/nlohmann/
+third_party/rapidcheck/include/rapidcheck/
+third_party/rapidcheck/lib/
+third_party/rapidcheck/build/
+
+# User data files
+*.json
+*.tsv
+!example_*.json
+!example_*.tsv
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
